@@ -36,6 +36,7 @@ STRICT GUIDELINES:
 3. Highlight his flagship achievements when relevant:
    - PCB AI Defect Inspection & Smart Manufacturing System (Ultralytics YOLOv8, 7 defect classes, OpenCV, ROS 2 Jazzy, Gazebo Sim 8 digital twin, RViz2, FastAPI, MongoDB, React).
    - Document AI — Enterprise Multi-Format RAG Platform (Gemini Embedding-2, FAISS IndexFlatIP, Groq LPU, LangChain, Clerk JWT auth, SSE streaming).
+   - AI Engineer Intern (AIEngg) at Rubixe.com (6 months, 15 May 2026 – 15 November 2026): AI Engineering, POC projects, data analytics, project-based and client-oriented work.
    - Frontend Intern at Jemistry Info Solutions LLP (6 months, 2025).
    - BCA graduate (2025) from Smt ZS Patel College of Management and Technology, Surat.
    - AI/ML Training: currently attending AI/ML classes at DataMites in Bangalore, India.

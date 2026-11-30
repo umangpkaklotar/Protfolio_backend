@@ -6,7 +6,7 @@
   - Computer Vision Engineer | AI & Deep Learning Developer
   - Web Developer | Frontend Developer | Shopify Developer | AI/ML Enthusiast
   - Creative Developer & AI Explorer
-- **Location**: Surat, Gujarat, India (Coordinates: 21.1702° N, 72.8311° E)
+- **Location**: Bangalore, Karnataka, India
 - **Email**: upkaklotar7@gmail.com
 - **LinkedIn**: https://www.linkedin.com/in/umang-kaklotar-802099303/
 - **GitHub**: https://github.com/umangpkaklotar?tab=repositories
@@ -113,6 +113,12 @@ Umang possesses a comprehensive technical skill set spanning frontend engineerin
 
 # Experience
 
+### AI Engineer Intern (AIEngg) — Rubixe.com
+- **Role**: AI Engineer Intern (AIEngg)
+- **Company**: Rubixe.com
+- **Duration**: 6 months (15 May 2026 – 15 November 2026)
+- **Focus**: AI Engineering, POC projects, data analytics, project-based and client-oriented work.
+
 ### Frontend Developer Intern — Jemistry Info Solutions LLP
 - **Role**: Frontend Developer Intern
 - **Company**: Jemistry Info Solutions LLP
@@ -133,6 +139,13 @@ Umang possesses a comprehensive technical skill set spanning frontend engineerin
 
 # Internship
 
+### AI Engineer Intern (AIEngg) — Rubixe.com
+- **Role**: AI Engineer Intern (AIEngg)
+- **Company**: Rubixe.com
+- **Duration**: 6 months (15 May 2026 – 15 November 2026)
+- **Focus**: AI Engineering, POC projects, data analytics, project-based and client-oriented work.
+
+### Frontend Developer Intern — Jemistry Info Solutions LLP
 - **Position**: Frontend Developer Intern
 - **Company**: Jemistry Info Solutions LLP
 - **Location**: Surat, Gujarat, India
@@ -304,7 +317,7 @@ Umang's portfolio provides downloadable and printable formats for his profession
 - **Email**: upkaklotar7@gmail.com
 - **LinkedIn**: https://www.linkedin.com/in/umang-kaklotar-802099303/
 - **GitHub**: https://github.com/umangpkaklotar?tab=repositories
-- **Location**: Surat, Gujarat, India (Coordinates: 21.1702° N, 72.8311° E)
+- **Location**: Bangalore, Karnataka, India
 - **Availability**: Open for freelance projects, full-stack web roles, and AI/ML engineering positions.
 - **Typical Response Time**: Under 24 hours.
 
@@ -361,7 +374,16 @@ Umang provides engineering and development services across:
 # Frequently Asked Questions
 
 ### Who is Umang P. Kaklotar?
-Umang P. Kaklotar is a Computer Vision Engineer, Web Developer, and AI/ML Enthusiast from Surat, Gujarat, India. He builds modern interactive web platforms, computer vision inspection systems, and enterprise generative AI solutions.
+Umang P. Kaklotar is a Computer Vision Engineer, Web Developer, and AI/ML Enthusiast based in Bangalore, Karnataka, India. He builds modern interactive web platforms, computer vision inspection systems, and enterprise generative AI solutions.
+
+### Where is Umang's current location?
+Umang's current location is Bangalore, Karnataka, India.
+
+### Where is Umang currently located / based?
+Umang is currently located and based in Bangalore, Karnataka, India.
+
+### What is Umang's location?
+Umang is located in Bangalore, Karnataka, India.
 
 ### What are Umang's core technical specialties?
 His core competencies include:
@@ -391,8 +413,20 @@ I am taking my AI/ML classes at DataMites in Bangalore, India.
 ### What are you currently studying?
 I am currently studying Artificial Intelligence and Machine Learning through classes at DataMites in Bangalore, India.
 
+### Where did Umang complete his AI internship?
+Umang completed his AI Engineer internship at Rubixe.com.
+
+### What was his role at Rubixe.com?
+His role at Rubixe.com was AI Engineer Intern (AIEngg).
+
+### When did he complete the internship?
+He completed the 6-month AI Engineer Internship at Rubixe.com from 15 May 2026 to 15 November 2026.
+
+### What was the focus of his internship?
+The focus of his internship at Rubixe.com was AI Engineering, POC projects, data analytics, and project-based and client-oriented work.
+
 ### What practical work experience does Umang have?
-Umang completed a 6-month internship as a Frontend Developer Intern at Jemistry Info Solutions LLP in Surat, building responsive web interfaces, converting Figma designs to React components, and integrating REST APIs.
+Umang completed a 6-month AI Engineer Internship (AIEngg) at Rubixe.com (15 May 2026 – 15 November 2026), focusing on AI Engineering, POC projects, data analytics, and project-based and client-oriented work. He also completed a 6-month internship as a Frontend Developer Intern at Jemistry Info Solutions LLP in Surat, building responsive web interfaces, converting Figma designs to React components, and integrating REST APIs.
 
 ### What databases does Umang work with?
 MongoDB and MySQL.
