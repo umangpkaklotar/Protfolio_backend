@@ -35,79 +35,34 @@ I’m passionate about exploring new AI technologies, developing impactful proje
 ---
 
 # Skills
-
-Umang possesses a comprehensive technical skill set spanning frontend engineering, backend services, computer vision, robotics simulation, databases, and developer tooling.
-
-- **Frontend Development**: HTML5, CSS3, JavaScript (ES6+), React 18, Bootstrap, Tailwind CSS, GSAP, Lenis (smooth scrolling), Three.js / @react-three/fiber / @react-three/drei, Vite.
-- **Backend Development**: Python (FastAPI, Uvicorn), PHP, Node.js, REST APIs, WebSockets, Server-Sent Events (SSE), API Integration.
-- **AI & Deep Learning / Computer Vision**: Ultralytics YOLOv8, YOLO, OpenCV (cv2), PyTorch, Torchvision, Scikit-Image, Scikit-Learn, NumPy, Pandas, Matplotlib, Object Detection, Bounding Box Annotation, Quality Classification (Pass/Rework/Scrap), Defect Localization, Transfer Learning, Model Calibration, NLP, Google Gemini Embedding API (`gemini-embedding-2`), FAISS Vector DB (`IndexFlatIP`), Groq LPU Ultra-Low Latency Inference (`qwen/qwen3.8-27b`, `llama-3.3-70b-versatile`), LangChain, Multi-tenant RAG, Semantic Chunking, Speech Recognition.
-- **Robotics & Industrial Simulation**: ROS 2 (Jazzy Jalisco), Gazebo Sim 8, RViz2, Sensor Cameras (640x480 R8G8B8 @ 10 FPS), Industrial Conveyor Automation, CvBridge, Virtual Sensor Integration, Virtual Proximity Sensors, Shop-floor Telemetry, SDF 3D Models, PCB Texture Mapping.
-- **Databases**: MongoDB (pymongo), MySQL.
-- **Tools & Environments**: Git, GitHub, VS Code, Postman, Linux / Bash, Vite, Clerk Authentication, canvas-confetti, Oxlint.
+- **Computer Vision**: Ultralytics YOLOv8, YOLOv11, PyTorch, OpenCV, CNNs, Object Detection, Transfer Learning, Automated Optical Inspection (AOI)
+- **Image Processing & Augmentation**: Roboflow, Edge Detection, Color Space Analysis (RGB/HSV), Feature Extraction
+- **Machine Learning & Evaluation**: scikit-learn, NumPy, Pandas, Matplotlib, Feature Engineering, EDA, Precision, Recall, F1-Score, mAP@0.5, Confusion Matrix
+- **Generative AI & LLMs**: Retrieval-Augmented Generation (RAG), Gemini Embedding-2, FAISS Vector Search (IndexFlatIP), Groq LPU Inference, Server-Sent Events (SSE), Prompt Guardrails
+- **Backend & Model Serving**: FastAPI, Uvicorn, RESTful APIs, WebSockets, Docker, Git, GitHub
+- **Programming Languages & Web**: Python, JavaScript, SQL, HTML5, CSS3, React.js, Tailwind CSS, MongoDB, MySQL, Postman, Vite
 
 ---
 
-# Frontend Skills
+# Frontend & Web Skills
 
-- **Core Technologies**: HTML5, CSS3, Modern JavaScript (ES6+).
-- **Libraries & Frameworks**: React (v18 & v19), Vite.
-- **Styling & Design Systems**: Tailwind CSS, Bootstrap, Custom CSS architectures (dark futuristic themes, HUD frames, responsive layouts).
-- **Animation & Creative Tech**: GSAP (GreenSock Animation Platform with ScrollTrigger), Lenis smooth scrolling, Three.js, React Three Fiber (@react-three/fiber), React Three Drei (@react-three/drei), Canvas Confetti.
-- **Frontend Capabilities**:
-  - Modular component architecture converting Figma designs into responsive interfaces.
-  - Interactive HUD dashboards and telemetry readouts.
-  - Mobile Web Camera API (`navigator.mediaDevices.getUserMedia`) for real-time mobile camera capture and inspection.
-  - State management, client-side caching, and error boundaries.
-  - Axios and Fetch API for asynchronous REST communication and Server-Sent Events (SSE) streaming readers.
+- **Programming Languages & Web**: Python, JavaScript, SQL, HTML5, CSS3, React.js, Tailwind CSS, MongoDB, MySQL, Postman, Vite.
 
 ---
 
-# Backend Skills
+# Backend & Model Serving Skills
 
-- **Programming Languages**: Python (Python 3.10+, 3.12+), JavaScript (Node.js), PHP.
-- **Frameworks & Servers**: FastAPI, Uvicorn (ASGI server), Node.js, Express concepts.
-- **Architecture & Communication**:
-  - Asynchronous microservices with Python `asyncio`.
-  - RESTful API design, request validation, and OpenAPI documentation.
-  - Real-time token streaming via Server-Sent Events (SSE).
-  - WebSockets for bi-directional streaming telemetry and camera frames.
-  - Multi-tenant data segregation and session management.
-- **Security & Authentication**:
-  - Clerk Auth integration (Clerk JWT token verification, `@clerk/react`, `clerk-backend-api`).
-  - Environment variable secrets management.
+- **Backend & Model Serving**: FastAPI, Uvicorn, RESTful APIs, WebSockets, Docker, Git, GitHub.
+- **Databases**: MongoDB, MySQL.
 
 ---
 
-# AI/ML Skills
+# AI, Computer Vision & ML Skills
 
-- **Computer Vision & Deep Learning**:
-  - Ultralytics YOLOv8 architecture (training custom weights e.g. `best.pt`, fine-tuning, inference).
-  - OpenCV (`cv2`) for image preprocessing, color conversion, bounding box rendering, coordinate scaling.
-  - PyTorch & Torchvision for tensor manipulation, model training, and deep learning pipelines.
-  - Scikit-Image for image processing metrics.
-  - Automated Optical Inspection (AOI) pipelines: inline camera synchronization, spatial Intersection-over-Union (IoU) metrics, confidence thresholding, industrial quality decision trees (Pass / Rework / Scrap).
-- **Large Language Models & Vector Systems (RAG)**:
-  - Vector Databases: FAISS (`faiss-cpu`, `IndexFlatIP` in-memory inner product index with sub-millisecond retrieval).
-  - Embeddings: Google Gemini Embedding API (`gemini-embedding-2`), L2-normalization for exact cosine similarity, batch chunk embedding (batches of 32).
-  - LLM Inference Engines: Groq Cloud LPU™ (`qwen/qwen3.8-27b`, `llama-3.3-70b-versatile`), temperature control (0.2) for zero hallucination, prompt guardrails, citation bubble grounding.
-  - Document Parsing: LangChain `RecursiveCharacterTextSplitter` (900 character chunks, 150 character overlap), PyPDF, `python-docx`.
-- **Classical Machine Learning**:
-  - Scikit-Learn: Linear regression, ensemble modeling (Random Forest, Gradient Boosting), cross-validation, hyperparameter tuning.
-  - Data Science Tools: NumPy, Pandas, Matplotlib, Seaborn.
-  - Feature Engineering: Exploratory Data Analysis (EDA), automated outlier removal, categorical encoding, dimensional transformations, RMSE minimization.
-
----
-
-# Tools & Technologies
-
-- **Version Control**: Git, GitHub (branching, pull requests, code reviews, collaboration).
-- **IDEs & Editors**: VS Code, Cursor.
-- **API Testing & Tooling**: Postman, cURL, Swagger / OpenAPI docs.
-- **Operating Systems & Terminal**: Linux / Bash, Windows PowerShell.
-- **Robotics Tooling**: ROS 2 Jazzy, Gazebo Sim 8, RViz2, CvBridge.
-- **Build Tools & Linters**: Vite, Oxlint.
-- **Authentication**: Clerk.
-- **Deployment & Cloud**: Vercel, Uvicorn, Docker-ready setups.
+- **Computer Vision**: Ultralytics YOLOv8, YOLOv11, PyTorch, OpenCV, CNNs, Object Detection, Transfer Learning, Automated Optical Inspection (AOI).
+- **Image Processing & Augmentation**: Roboflow, Edge Detection, Color Space Analysis (RGB/HSV), Feature Extraction.
+- **Machine Learning & Evaluation**: scikit-learn, NumPy, Pandas, Matplotlib, Feature Engineering, EDA, Precision, Recall, F1-Score, mAP@0.5, Confusion Matrix.
+- **Generative AI & LLMs**: Retrieval-Augmented Generation (RAG), Gemini Embedding-2, FAISS Vector Search (IndexFlatIP), Groq LPU Inference, Server-Sent Events (SSE), Prompt Guardrails.
 
 ---
 
@@ -385,12 +340,15 @@ Umang is currently located and based in Bangalore, Karnataka, India.
 ### What is Umang's location?
 Umang is located in Bangalore, Karnataka, India.
 
-### What are Umang's core technical specialties?
-His core competencies include:
-1. Computer Vision & Deep Learning: Ultralytics YOLOv8, OpenCV, PyTorch, AOI defect detection.
-2. Industrial Robotics: ROS 2 (Jazzy), Gazebo Sim 8, RViz2, conveyor digital twins.
-3. Generative AI / RAG: Google Gemini Embeddings, FAISS, Groq Cloud LPU, LangChain.
-4. Full-Stack Web Development: React, Vite, GSAP, Tailwind CSS, FastAPI, MongoDB.
+## What are Umang's core skills and technical specialties?
+- **Computer Vision**: Ultralytics YOLOv8, YOLOv11, PyTorch, OpenCV, CNNs, Object Detection, Transfer Learning, Automated Optical Inspection (AOI)
+- **Image Processing & Augmentation**: Roboflow, Edge Detection, Color Space Analysis (RGB/HSV), Feature Extraction
+- **Machine Learning & Evaluation**: scikit-learn, NumPy, Pandas, Matplotlib, Feature Engineering, EDA, Precision, Recall, F1-Score, mAP@0.5, Confusion Matrix
+- **Generative AI & LLMs**: Retrieval-Augmented Generation (RAG), Gemini Embedding-2, FAISS Vector Search (IndexFlatIP), Groq LPU Inference, Server-Sent Events (SSE), Prompt Guardrails
+- **Backend & Model Serving**: FastAPI, Uvicorn, RESTful APIs, WebSockets, Docker, Git, GitHub
+- **Programming Languages & Web**: Python, JavaScript, SQL, HTML5, CSS3, React.js, Tailwind CSS, MongoDB, MySQL, Postman, Vite
+
+## Project & Career FAQs
 
 ### What is the PCB Defect Detection project?
 It is an industrial AI smart manufacturing inspection system that uses a fine-tuned Ultralytics YOLOv8 model (`best.pt`) to detect 7 types of PCB defects (Copper, Mousebite, Open, Pin-hole, Short, Spur, Missing Hole) with high confidence. It supports desktop image uploads, live mobile camera feeds, and a complete ROS 2 + Gazebo digital twin conveyor simulation with RViz2 real-time monitoring and MongoDB audit tracking. Live at https://pcb-frontend.getvoroa.com/.
